@@ -5,6 +5,8 @@
 See whether ChatGPT, Codex and Claude Code are working, done or waiting for you, on the small OLED of
 your ROG Azoth keyboard.
 
+### [⬇ Download for Windows](https://github.com/Xiaozhi1101/azoth-bots/releases)
+
 ![The keyboard screen in four situations](docs/preview.gif)
 
 > **Beta.** Tested on one ROG Azoth (USB and 2.4 GHz) with Windows 11. This is an unofficial hobby
@@ -43,7 +45,7 @@ your ROG Azoth keyboard.
 
 ## Install
 
-1. Download the zip from **Releases** and extract it to a folder that you will keep.
+1. Download the zip from [Releases](https://github.com/Xiaozhi1101/azoth-bots/releases) and extract it to a folder that you will keep.
 2. Run `AzothBots.exe`. The download is not code-signed, so Windows SmartScreen may warn you. Only
    continue if you got it from this repository and the SHA-256 matches; otherwise build it yourself.
 3. Read the first message and choose OK. If you use Claude Code, it also offers to connect it.

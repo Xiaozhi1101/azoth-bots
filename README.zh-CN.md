@@ -4,6 +4,8 @@
 
 在 ROG 夜魔（Azoth）键盘的 OLED 小屏上，看 ChatGPT、Codex 和 Claude Code 是在工作、已完成，还是在等你。
 
+### [⬇ 下载 Windows 版](https://github.com/Xiaozhi1101/azoth-bots/releases)
+
 ![小屏的四种情况](docs/preview.gif)
 
 > **测试版。** 只在一把 ROG 夜魔（有线和 2.4G）和 Windows 11 上测试过。这是非官方的个人项目，与 ASUS、OpenAI、Anthropic 没有关联，也未获其认可。
@@ -36,7 +38,7 @@
 
 ## 安装
 
-1. 从 **Releases** 下载 zip，解压到一个会长期保留的文件夹。
+1. 从 [Releases](https://github.com/Xiaozhi1101/azoth-bots/releases) 下载 zip，解压到一个会长期保留的文件夹。
 2. 运行 `AzothBots.exe`。程序没有代码签名，Windows SmartScreen 可能会警告。请确认文件来自本仓库且 SHA-256 一致后再继续，否则可以自己编译。
 3. 阅读首次提示并点“确定”。如果你用 Claude Code，程序会询问是否连接。
 4. 想开机自动运行，点击托盘图标（可能在 `^` 箭头里），选择 **登录时启动**。
